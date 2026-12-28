@@ -509,6 +509,31 @@ footer .wrapper .column h4.erfolgsMeldung {
 	padding: 10px;
 }
 
+/* Spamschutz-Widget (ALTCHA) im Kontaktformular: im Stil der Eingabefelder */
+/* Kontaktformular: alle Felder genau so breit wie ihre Spalte */
+footer .inputfield, footer textarea, footer altcha-widget
+{
+        width:100%;
+        box-sizing:border-box;
+}
+
+footer altcha-widget
+{
+        display:block;
+        font-family: 'Raleway', sans-serif;
+        font-size:14px;
+        --altcha-max-width: 100%;
+        --altcha-padding: 6px 8px;
+        --altcha-color-base: #EBE8DE;
+        --altcha-color-base-content: #333333;
+        --altcha-border-width: 0;
+        --altcha-border-radius: 5px;
+        --altcha-checkbox-size: 18px;
+        --altcha-checkbox-border-color: #ababab;
+        --altcha-color-primary: #e56038;
+        --altcha-color-success: #5a9a3c;
+}
+
 /* FOOTER */
 
 footer
@@ -516,8 +541,23 @@ footer
         position:relative;
         clear:both;
         width:auto;
-        height:350px;
+        min-height:350px;
+        padding-bottom:100px; /* Platz für #copyright (absolut unten, 70px) */
+        box-sizing:border-box;
         background:#333333;
+}
+
+footer .wrapper::after
+{
+        content:"";
+        display:block;
+        clear:both;
+}
+
+/* Button "senden" auf Höhe des Spamschutz-Widgets */
+footer .wrapper .column.rightlist ul li:first-child
+{
+        margin-bottom:5px;
 }
 
 footer .wrapper
@@ -971,7 +1011,7 @@ footer .wrapper .column h4
         input
         {
                 width:auto;
-		 }		
+		 }
 		 textarea
         {
                 width:auto;

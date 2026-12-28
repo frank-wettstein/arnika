@@ -448,7 +448,7 @@ der Ferienwohnung kommt, werden Ihre Daten unverzüglich gelöscht.</p>
 
 
      <li>
-       	<altcha-widget challenge="altcha-challenge.php" name="altcha" language="de" auto="onfocus"></altcha-widget>
+       	<altcha-widget challenge="altcha-challenge.php" name="altcha" language="de" auto="onfocus" configuration='{"hideFooter": true}'></altcha-widget>
     </li>
     </ul>
   </article>
