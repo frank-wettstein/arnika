@@ -498,6 +498,17 @@ transition: all 0.7s ease;
 
 
 
+/* Bestätigung nach erfolgreichem Versand des Kontaktformulars */
+footer .wrapper .column h4.erfolgsMeldung {
+	background-color: #5a9a3c;
+	border-radius: 5px;
+	border-bottom: none;
+	color: #fff;
+	font-size: 16px;
+	line-height: 1.5;
+	padding: 10px;
+}
+
 /* FOOTER */
 
 footer

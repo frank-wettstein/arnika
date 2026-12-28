@@ -65,7 +65,7 @@ function kontaktMailSenden($name, $email, $mitteilung)
 function kontaktRueckmeldung($gesendet)
 {
 	if ($gesendet) {
-		return '<h4>Vielen Dank für Ihr Interesse. Ich melde mich schnellstmöglich bei Ihnen.</h4>';
+		return '<article class="column"><h4 class="erfolgsMeldung">Vielen Dank für Ihre Nachricht, ich werde Sie bald kontaktieren.</h4></article>';
 	}
 	return '<h4 class="fehlerMeldungen">Leider ist beim Versand ein Fehler aufgetreten. Bitte schreiben Sie mir direkt an <a href="mailto:arnika@chalet-adelboden.ch">arnika@chalet-adelboden.ch</a>.</h4>';
 }
