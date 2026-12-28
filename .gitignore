@@ -1,2 +1,4 @@
 .DS_Store
 php/mail-config.php
+php/kontakt-fehler.log
+php/altcha-verwendet.json

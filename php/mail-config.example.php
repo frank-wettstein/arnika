@@ -16,4 +16,8 @@ return [
     'from_name'  => 'Chalet Arnika Website',
     'to'         => 'arnika@chalet-adelboden.ch',
     'to_name'    => 'Chalet Arnika',
+
+    // Geheimer Schlüssel für den Spamschutz (ALTCHA), beliebige lange Zufallszeichenfolge.
+    // Erzeugen z. B. mit: openssl rand -hex 32
+    'altcha_secret' => 'HIER-ZUFAELLIGEN-SCHLUESSEL-EINTRAGEN',
 ];

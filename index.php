@@ -232,6 +232,7 @@
             "petsAllowed": "Auf Anfrage"
         }
         </script>
+        <script async defer src="js/altcha/altcha.i18n.min.js" type="module"></script>
     </head>
 
 	<body>
@@ -561,10 +562,8 @@ inklusive  Parkplatz</p>
                     
                     <?php
 					
-	// sprachliche und regionale Einstellungen auf Deutsch
-	setlocale(LC_TIME, "de_DE.utf8"); // Deutsch (DE)
-	setlocale(LC_TIME, "de_AT.utf8"); // Deutsch (AT)
-	setlocale(LC_TIME, "de_CH.utf8"); // Deutsch (CH)
+	// Spamschutz (ALTCHA)
+	require_once __DIR__ . '/php/altcha-schutz.php';
 	
 	/* C: Fehlerdefinitionen
 	---------------------------
@@ -578,8 +577,8 @@ inklusive  Parkplatz</p>
 	$validierung['name']['fehlerMeldung']	 = '- Vorname/Nachname';
 	$validierung['email']['istFalsch']			 = !filter_var($_POST['email'] ?? '', FILTER_VALIDATE_EMAIL); // !filter_var überprüft, ob die eingegebene email gültig sein kann
 	$validierung['email']['fehlerMeldung']		 = '- E-Mail-Adresse';
-	$validierung['wochentag']['istFalsch']	  	 = strtolower(strftime('%A'))  != strtolower(trim($_POST['wochentag'] ?? ''));
-	$validierung['wochentag']['fehlerMeldung']	 = '- Heutiger Wochentag';
+	$validierung['altcha']['istFalsch']		 = !altchaPruefen($_POST['altcha'] ?? '');
+	$validierung['altcha']['fehlerMeldung']	 = '- Spamschutz bestätigen';
 	
 	/*
 	D: Gab's Fehler?
@@ -637,7 +636,7 @@ inklusive  Parkplatz</p>
     
        
      <li>     	
-       	<input  type="text" name="wochentag" id="wochentag" class="inputfield" placeholder="Heutiger Wochentag">
+       	<altcha-widget challenge="altcha-challenge.php" name="altcha" language="de" auto="onfocus"></altcha-widget>
     </li>
     </ul>
   </article>
