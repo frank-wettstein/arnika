@@ -1,13 +1,18 @@
 <?php
-// Vorlage: kopieren nach php/mail-config.php und Passwort eintragen.
+// Vorlage: kopieren nach php/mail-config.php und ausfüllen.
 // php/mail-config.php wird NICHT ins Git eingecheckt (siehe .gitignore),
-// muss aber auf den Server hochgeladen werden.
+// muss aber von Hand auf den Server hochgeladen werden.
+//
+// username/from: ein echtes Infomaniak-POSTFACH (kein Alias/keine Weiterleitung),
+//                username und from müssen gleich sein. Diese Adresse ist auf der
+//                Website nirgends sichtbar, nur im Mail-Header der Formular-Mails.
+// to:            Empfänger, darf eine Weiterleitung sein (arnika@ leitet weiter).
 return [
     'host'       => 'mail.infomaniak.com',
     'port'       => 587,
-    'username'   => 'arnika@chalet-adelboden.ch',
+    'username'   => 'POSTFACH@example.com',
     'password'   => 'HIER-PASSWORT-EINTRAGEN',
-    'from'       => 'arnika@chalet-adelboden.ch',
+    'from'       => 'POSTFACH@example.com',
     'from_name'  => 'Chalet Arnika Website',
     'to'         => 'arnika@chalet-adelboden.ch',
     'to_name'    => 'Chalet Arnika',

@@ -25,7 +25,12 @@ function kontaktMailSenden($name, $email, $mitteilung)
 	// In der Mitteilung sollen Zeilenumbrüche übernommen werden (nl2br)
 	$html = str_replace('***MITTEILUNG***', nl2br(htmlspecialchars($mitteilung, ENT_QUOTES, 'UTF-8')), $html);
 
-	$mailConfig = require __DIR__ . '/mail-config.php';
+	$configDatei = __DIR__ . '/mail-config.php';
+	if (!is_file($configDatei)) {
+		error_log('Kontaktformular: php/mail-config.php fehlt auf dem Server');
+		return false;
+	}
+	$mailConfig = require $configDatei;
 
 	$m = new \PHPMailer\PHPMailer\PHPMailer(true);
 	try {
