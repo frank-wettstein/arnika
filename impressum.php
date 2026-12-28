@@ -381,11 +381,11 @@ der Ferienwohnung kommt, werden Ihre Daten unverzüglich gelöscht.</p>
 	*/
 
 	$validierung = array();
-	$validierung['name']['istFalsch']		 = strlen($_POST['name']) < 2; // sind weniger als 2 Zeichen erfasst, dann gab ein TRUE, also ein falsch zurück
+	$validierung['name']['istFalsch']		 = strlen(trim($_POST['name'] ?? '')) < 2; // sind weniger als 2 Zeichen erfasst, dann gab ein TRUE, also ein falsch zurück
 	$validierung['name']['fehlerMeldung']	 = '- Vorname/Nachname';
-	$validierung['email']['istFalsch']			 = !filter_var($_POST['email'], FILTER_VALIDATE_EMAIL); // !filter_var überprüft, ob die eingegebene email gültig sein kann
+	$validierung['email']['istFalsch']			 = !filter_var($_POST['email'] ?? '', FILTER_VALIDATE_EMAIL); // !filter_var überprüft, ob die eingegebene email gültig sein kann
 	$validierung['email']['fehlerMeldung']		 = '- E-Mail-Adresse';
-	$validierung['wochentag']['istFalsch']	  	 = strtolower(strftime('%A'))  != strtolower($_POST['wochentag']);
+	$validierung['wochentag']['istFalsch']	  	 = strtolower(strftime('%A'))  != strtolower(trim($_POST['wochentag'] ?? ''));
 	$validierung['wochentag']['fehlerMeldung']	 = '- Heutiger Wochentag';
 
 	/*
@@ -398,7 +398,7 @@ der Ferienwohnung kommt, werden Ihre Daten unverzüglich gelöscht.</p>
 	*/
 	$formularZeigen = FALSE; // Annahme: Das Formular muss nicht gezeigt werden
 							 // Boolscher Wert (ja oder Nein, TURE oder FLASE, wahr oder falsch, 1 oder 0)
-	$fehlermeldungen = '';   // Variable, in der die Fehlertextge gesammelt werden
+	$fehlerMeldungen = '';   // Variable, in der die Fehlertextge gesammelt werden
 	// Prüfen, ob mindestens eines der Felder falsch ist
 	foreach($validierung as $feldName => $eigenschaften) {
 		// wurde dieses Feld falsch ausgefüllt?
@@ -433,13 +433,13 @@ der Ferienwohnung kommt, werden Ihre Daten unverzüglich gelöscht.</p>
 	<ul>
        <li>
         <input  type="text" name="name" id="name"  class="inputfield"  placeholder="Vorname / Nachname"
-        value="<?php echo htmlspecialchars(stripslashes($_POST['name'])); ?>">
+        value="<?php echo htmlspecialchars(stripslashes($_POST['name'] ?? '')); ?>">
     </li>
 
 
    	<li>
      	<input  type="text" name="email" id="email"  class="inputfield" placeholder="E-Mail-Adresse"
-        value="<?php echo htmlspecialchars(stripslashes($_POST['email'])); ?>">
+        value="<?php echo htmlspecialchars(stripslashes($_POST['email'] ?? '')); ?>">
     </li>
 
 
@@ -452,7 +452,7 @@ der Ferienwohnung kommt, werden Ihre Daten unverzüglich gelöscht.</p>
            <h4>und teilen Sie mir Ihr Anliegen mit.</h4>
               <ul>
      		    <li>
-     			  <textarea name="mitteilung" id="mitteilung"  class="textarea" placeholder="Mitteilung"><?php echo htmlspecialchars(stripslashes($_POST['mitteilung']));?></textarea>
+     			  <textarea name="mitteilung" id="mitteilung"  class="textarea" placeholder="Mitteilung"><?php echo htmlspecialchars(stripslashes($_POST['mitteilung'] ?? ''));?></textarea>
     			</li>
    				 <li>
   			    <input type="submit" name="submit" value="senden" class="button" />
@@ -471,46 +471,12 @@ der Ferienwohnung kommt, werden Ihre Daten unverzüglich gelöscht.</p>
 	*/
 	else {
 
-		// H: Datenverarbeitung, Versand als HTML-Mail an den Betreiber der Website
-		$html = file_get_contents('gui/mailvorlage.html');
-		// Alle Platzhalter durch die Benutzereingaben ersetzen
-		$html = str_replace('***NAME***', $_POST['name'], $html);
-		$html = str_replace('***EMAIL***', $_POST['email'], $html);
-		// In der Mitteilung sollen Zeilenumbrüche übernommen werden (nl2br)
-		$html = str_replace('***MITTEILUNG***', nl2br($_POST['mitteilung']), $html);
+		// H: Versand als HTML-Mail an den Betreiber der Website (siehe php/kontakt-senden.php)
+		require_once __DIR__ . '/php/kontakt-senden.php';
+		$gesendet = kontaktMailSenden($_POST['name'] ?? '', $_POST['email'] ?? '', $_POST['mitteilung'] ?? '');
 
-
-		// PHPMailer-Klasse inbetten
-		include('php/class.phpmailer.php');
-
-		// Neue Instanz von PHPMailer erzeugen mittels $m (Analog Floash: symbol von Bibliothek auf die Bühne ziehen")
-		$m = new PHPMailer();
-		// Eigenschaften des Mail-objekts einstellen
-		$m-> From = 'arnika@chalet-adelboden.ch'; // falls Absenderadresse rein soll: = $POST['email'];
-		$m-> FromName = $_POST['email'];		// Absendername
-		$m-> Subject = 'Kontaktformular Arnika';			// Betreffzeile
-		$m-> AddAddress('arnika@chalet-adelboden.ch', 'Chalet Arnika');	// Empfänger
-		$m-> Body = $html;												// Inhlat dser Mailnachricht
-		$m-> isHTML(TRUE);												// Es handelt sich um ein HTML-Mail
-		$m-> CharSet = 'utf-8';
-		$m-> Send();
-
-		// Speicher freigeben
-		$m = null;
-
-
-
-
-
-
-
-
-
-
-
-
-		// I: Rückmeldung an den Benutzer, Vielen Dank und so....
-		echo '<h4>Vielen Dank für ihr Interesse. Ich melde mich schnellstmöglich bei ihnen.</h4>';
+		// I: Rückmeldung an den Benutzer
+		echo kontaktRueckmeldung($gesendet);
 
 
 	}
