@@ -12,16 +12,18 @@ require_once __DIR__ . '/PHPMailer/Exception.php';
 require_once __DIR__ . '/PHPMailer/PHPMailer.php';
 require_once __DIR__ . '/PHPMailer/SMTP.php';
 
-function kontaktMailSenden($name, $email, $mitteilung)
+function kontaktMailSenden($name, $email, $wohnort, $mitteilung)
 {
 	$name       = trim((string) $name);
 	$email      = trim((string) $email);
+	$wohnort    = trim((string) $wohnort);
 	$mitteilung = trim((string) $mitteilung);
 
 	// Benutzereingaben für die HTML-Mail escapen
 	$html = file_get_contents(__DIR__ . '/../gui/mailvorlage.html');
 	$html = str_replace('***NAME***', htmlspecialchars($name, ENT_QUOTES, 'UTF-8'), $html);
 	$html = str_replace('***EMAIL***', htmlspecialchars($email, ENT_QUOTES, 'UTF-8'), $html);
+	$html = str_replace('***WOHNORT***', htmlspecialchars($wohnort, ENT_QUOTES, 'UTF-8'), $html);
 	// In der Mitteilung sollen Zeilenumbrüche übernommen werden (nl2br)
 	$html = str_replace('***MITTEILUNG***', nl2br(htmlspecialchars($mitteilung, ENT_QUOTES, 'UTF-8')), $html);
 
@@ -51,7 +53,7 @@ function kontaktMailSenden($name, $email, $mitteilung)
 		$m->Subject = 'Kontaktformular Arnika: ' . $name;
 		$m->isHTML(true);
 		$m->Body    = $html;
-		$m->AltBody = "Name: $name\nE-Mail: $email\n\nMitteilung:\n$mitteilung";
+		$m->AltBody = "Name: $name\nE-Mail: $email\nWohnort: $wohnort\n\nMitteilung:\n$mitteilung";
 
 		$m->send();
 		return true;

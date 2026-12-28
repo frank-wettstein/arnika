@@ -633,6 +633,11 @@ inklusive  Parkplatz</p>
      	<input  type="text" name="email" id="email"  class="inputfield" placeholder="E-Mail-Adresse" 
         value="<?php echo htmlspecialchars(stripslashes($_POST['email'] ?? '')); ?>"> 
     </li>
+
+   	<li>
+     	<input  type="text" name="wohnort" id="wohnort"  class="inputfield" placeholder="Wohnort"
+        value="<?php echo htmlspecialchars(stripslashes($_POST['wohnort'] ?? '')); ?>">
+    </li>
     
        
      <li>     	
@@ -665,7 +670,7 @@ inklusive  Parkplatz</p>
 		
 		// H: Versand als HTML-Mail an den Betreiber der Website (siehe php/kontakt-senden.php)
 		require_once __DIR__ . '/php/kontakt-senden.php';
-		$gesendet = kontaktMailSenden($_POST['name'] ?? '', $_POST['email'] ?? '', $_POST['mitteilung'] ?? '');
+		$gesendet = kontaktMailSenden($_POST['name'] ?? '', $_POST['email'] ?? '', $_POST['wohnort'] ?? '', $_POST['mitteilung'] ?? '');
 
 		// I: Rückmeldung an den Benutzer
 		echo kontaktRueckmeldung($gesendet);
