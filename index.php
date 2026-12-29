@@ -1,15 +1,13 @@
 
 <!DOCTYPE HTML>
-<html><head>
+<html lang="de-CH"><head>
         <meta charset="UTF-8">
-        <meta name="keywords" content="Ferien, Ferienwohnung, Adelboden, Berner Oberland, Chalet, Skiferien, Familienurlaub, Schweizer Alpen" />
-        <meta name="description" content="Gem&uuml;tliche 4,5-Zimmer-Ferienwohnung in Adelboden zu vermieten. 3 Schlafzimmer, grosser Balkon mit herrlicher Aussicht auf Lohner und Steghorn. Ideal f&uuml;r Familien - Sommer und Winter." />
-        <meta name="Content-Language" content="de" />
+        <meta name="description" content="Ferienwohnung im Chalet Arnika in Adelboden (Berner Oberland): 4,5 Zimmer, 3 Schlafzimmer, grosser Balkon mit Bergsicht, ruhige Südhanglage. CHF 700 pro Woche." />
 
         <!-- Open Graph / Social Media -->
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Ferienwohnung Chalet Arnika - Adelboden" />
-        <meta property="og:description" content="Gem&uuml;tliche 4,5-Zimmer-Ferienwohnung mit herrlicher Aussicht im Berner Oberland. 3 Schlafzimmer, grosser Balkon - ideal f&uuml;r Familien." />
+        <meta property="og:title" content="Ferienwohnung Adelboden mieten – Chalet Arnika, 4,5 Zimmer" />
+        <meta property="og:description" content="Ferienwohnung im Chalet Arnika in Adelboden (Berner Oberland): 4,5 Zimmer, 3 Schlafzimmer, grosser Balkon mit Bergsicht, ruhige Südhanglage. CHF 700 pro Woche." />
         <meta property="og:image" content="https://www.chalet-adelboden.ch/img/chalet-slide-3.jpg" />
         <meta property="og:url" content="https://www.chalet-adelboden.ch/" />
         <meta property="og:locale" content="de_CH" />
@@ -22,12 +20,11 @@
         <meta name="robots" content="index,follow">
         <meta name="revisit-after" content="7 days">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Chalet Arnika - Adelboden - Ferienwohnung zu vermieten</title>
+        <title>Ferienwohnung Adelboden mieten – Chalet Arnika, 4,5 Zimmer</title>
         <link rel="stylesheet" href="css/reset.css" type="text/css" media="screen" />
         <link rel="stylesheet" href="css/style.css" type="text/css" media="screen" />
         <link href="lightbox/css/lightbox.css" rel="stylesheet" />
 	    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="shortcut icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <meta name="apple-mobile-web-app-title" content="Arnika" />
@@ -41,7 +38,7 @@
         
         <!-- include extern jQuery file but fall back to local file if extern one fails to load !-->
         <script src="https://code.jquery.com/jquery-1.7.2.min.js"></script>
-        <script type="text/javascript">window.jQuery || document.write('<script type="text/javascript" src="js\/vendor\/1.7.2.jquery.min"><\/script>')</script>
+        <script type="text/javascript">window.jQuery || document.write('<script type="text/javascript" src="js\/vendor\/1.7.2.jquery.min.js"><\/script>')</script>
         
         <script src="lightbox/js/lightbox.js"></script>
         <script src="js/vendor/prefixfree.min.js"></script>
@@ -202,11 +199,25 @@
         <script type="application/ld+json">
         {
             "@context": "https://schema.org",
-            "@type": "LodgingBusiness",
+            "@type": "VacationRental",
+            "@id": "https://www.chalet-adelboden.ch/#chalet-arnika",
+            "additionalType": "Apartment",
+            "identifier": "chalet-arnika-adelboden",
             "name": "Chalet Arnika",
-            "description": "Gemütliche 4,5-Zimmer-Ferienwohnung in Adelboden mit herrlicher Aussicht auf Lohner und Steghorn",
+            "description": "4,5-Zimmer-Ferienwohnung im 1. Stock des Chalets Arnika im Stiegelschwand, ca. 2 km oberhalb von Adelboden. 3 Schlafzimmer, grosser Balkon, Aussicht auf Lohner, Steghorn und Tschingellochtighorn.",
             "url": "https://www.chalet-adelboden.ch/",
-            "image": "https://www.chalet-adelboden.ch/img/chalet-slide-3.jpg",
+            "image": [
+                "https://www.chalet-adelboden.ch/img/chalet-slide-3.jpg",
+                "https://www.chalet-adelboden.ch/img/chalet-slide-1.jpg",
+                "https://www.chalet-adelboden.ch/img/chalet-slide-2.jpg",
+                "https://www.chalet-adelboden.ch/img/chalet-slide-4.jpg",
+                "https://www.chalet-adelboden.ch/img/chalet-slide-5.jpg",
+                "https://www.chalet-adelboden.ch/img/chalet-slide-6.jpg",
+                "https://www.chalet-adelboden.ch/img/chalet-slide-7.jpg",
+                "https://www.chalet-adelboden.ch/img/chalet-slide-8.jpg",
+                "https://www.chalet-adelboden.ch/img/winter-slide-1.jpg",
+                "https://www.chalet-adelboden.ch/img/sommer-slide-2.jpg"
+            ],
             "address": {
                 "@type": "PostalAddress",
                 "streetAddress": "Röschtalweg 8",
@@ -215,21 +226,68 @@
                 "addressRegion": "BE",
                 "addressCountry": "CH"
             },
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": "46.485896",
-                "longitude": "7.5506234"
-            },
-            "priceRange": "CHF 500/Woche",
-            "amenityFeature": [
-                {"@type": "LocationFeatureSpecification", "name": "3 Schlafzimmer", "value": true},
-                {"@type": "LocationFeatureSpecification", "name": "Balkon", "value": true},
-                {"@type": "LocationFeatureSpecification", "name": "Küche", "value": true},
-                {"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true},
-                {"@type": "LocationFeatureSpecification", "name": "Parkplatz", "value": true}
+            "latitude": 46.485896,
+            "longitude": 7.5506234,
+            "priceRange": "CHF 700 pro Woche",
+            "checkinTime": "15:00:00",
+            "checkoutTime": "10:00:00",
+            "petsAllowed": "Auf Anfrage",
+            "knowsLanguage": [
+                "de-CH"
             ],
-            "numberOfRooms": "4.5",
-            "petsAllowed": "Auf Anfrage"
+            "containsPlace": {
+                "@type": "Accommodation",
+                "additionalType": "EntirePlace",
+                "occupancy": {
+                    "@type": "QuantitativeValue",
+                    "value": 5
+                },
+                "numberOfBedrooms": 3,
+                "numberOfRooms": 4.5,
+                "smokingAllowed": false,
+                "amenityFeature": [
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "balcony",
+                        "value": true
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "kitchen",
+                        "value": true
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "ovenStove",
+                        "value": true
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "tv",
+                        "value": true
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "crib",
+                        "value": true
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "wifi",
+                        "value": true
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "outdoorGrill",
+                        "value": true
+                    },
+                    {
+                        "@type": "LocationFeatureSpecification",
+                        "name": "parkingType",
+                        "value": "Free"
+                    }
+                ]
+            }
         }
         </script>
         <script async defer src="js/altcha/altcha.i18n.min.js" type="module"></script>
@@ -251,7 +309,7 @@
                 </ul>
             </div>           
             <h1>Chalet Arnika</h1>
-            <p>Röschtalweg 8 | 3715 Adelboden </p>           
+            <p>Röschtalweg 8 | 3715 Adelboden</p>           
             
             <nav>
                 <ul>
@@ -306,12 +364,12 @@
 
         </section>
     <section id="spacer">  
-            <p>Gemütliche 4,5&#8211;Zimmer&#8211;Ferienwohnung in Adelboden zu vermieten .</p>
+            <p>Gemütliche 4,5&#8211;Zimmer&#8211;Ferienwohnung in Adelboden zu vermieten.</p>
         </section>
         <section id="boxcontent">
             <article>            	               
                 <img src="img/icon1.png" alt="Icon Wohnungsbeschreibung - 4,5-Zimmer-Ferienwohnung Adelboden"/>                
-                <h3>Beschreibung</h3>
+                <h2>Beschreibung</h2>
                 <p>Die grosszügige 4 ½- Zimmer-Wohnung liegt im 1. Stock und präsentiert sich folgendermassen:</p>
                <ul class="subspace">
                   <li> 3 Schlafzimmer (5 Betten, 1 Kindergitterbett), </li>
@@ -327,15 +385,15 @@
             </article>
           <article>            	     
                 <img src="img/icon2.png" alt="Icon Lage - Chalet Arnika im Stiegelschwand oberhalb Adelboden"/>              
-            <h3>Lage</h3>
+            <h2>Lage</h2>
               <p>        	
-              Adelboden (1'350 m ü. M., ) liegt im Westen des Berner Oberlands, am Ende des Engstligentals und  verfügt über das 3. grösste Skigebiet der Schweiz. Aber auch im  Sommer hat Adelboden viel zu bieten.</p>
+              Adelboden (1'350 m ü. M.) liegt im Westen des Berner Oberlands, am Ende des Engstligentals und  verfügt über das 3. grösste Skigebiet der Schweiz. Aber auch im  Sommer hat Adelboden viel zu bieten.</p>
 <p>&nbsp;</p>
-                <p>Das Chalet Arnika befindet sich im Stiegelschwand, ca. 2 km oberhalb des Dorfes an ruhiger und sonniger Südhanglage mit herrlicher Aussicht in Richtung Gilbach auf Lohner, Steghorn. und Tschingellochtighorn.</p>
+                <p>Das Chalet Arnika befindet sich im Stiegelschwand, ca. 2 km oberhalb des Dorfes an ruhiger und sonniger Südhanglage mit herrlicher Aussicht in Richtung Gilbach auf Lohner, Steghorn und Tschingellochtighorn.</p>
           </article>
           <article>            	    
                 <img src="img/icon3.png" alt="Icon Anfahrt - Wegbeschreibung zum Chalet Arnika Adelboden"/>                
-            <h3>Anfahrt</h3>
+            <h2>Anfahrt</h2>
               <p>Im Winter ist das Haus nur zu Fuss (2 Min.)  erreichbar. Parkmöglichkeiten gibt es unten am Weg oder bei schneefreien Strassen direkt vor dem Chalet.    </p>
                 <p>Auto: 3 Min. ab Adelboden Dorf. </p>
                        <p>&raquo; <a class="various fancybox.iframe" href="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d5591.375515652908!2d7.5506234!3d46.485896!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x478f020e18e800bd%3A0x33753601060e40f0!2sR%C3%B6schtalweg+8%2C+3715+Adelboden!5e1!3m2!1sde!2sch!4v1422444449716" title="Routenplaner">                  
@@ -346,6 +404,17 @@
                 <p>Bus: ab Adelboden Post mit dem Bus Nr. 236 bis Haltestelle &laquo;Jugendhaus Heilsarmee&raquo; (5 Min.). Nach weiteren 5 Min. Fussweg erreichen Sie das Arnika.</p>
             </article>
             <br class="clear"/>
+        </section>
+        <section id="region">
+            <h2>Ferien in Adelboden: Winter und Sommer</h2>
+            <article>
+                <h3>Winter</h3>
+                <p>Die Skiregion Adelboden-Lenk bietet knapp 200 km Pisten und 63 Bahnen und Lifte. Dazu gehören unter anderem Silleren-Chuenisbärgli, Tschentenalp, Engstligenalp und Elsigen-Metsch.</p>
+            </article>
+            <article>
+                <h3>Sommer</h3>
+                <p>Adelboden ist ein Ausgangspunkt für Wanderungen und Bergtouren. Ein bekanntes Ziel sind die Engstligenfälle: Mit rund 600 m Fallhöhe gelten sie als die zweithöchsten Wasserfälle der Schweiz. Auf die Engstligenalp oberhalb der Fälle fährt eine Luftseilbahn.</p>
+            </article>
         </section>
     <section id="spacer">  
             <p class="center"><a id="galerie"></a>Das Schönste ist die Aussicht ... &nbsp;und die Ruhe . </p>
@@ -412,7 +481,7 @@
                         <strong>
                             Sommer & Herbst
                     </strong>
-                        Imposante Berglandschaft mit blühende Alpwiesen.
+                        Imposante Berglandschaft mit blühenden Alpwiesen.
                     </figcaption>
                 </figure>
             </article>
@@ -434,7 +503,7 @@
                         <strong>
                             Winter
                       </strong>
-                       Verschneite Weiden und, märchenhaft weisse Wälder.
+                       Verschneite Weiden und märchenhaft weisse Wälder.
                     </figcaption>
                 </figure>
             </article>
@@ -503,7 +572,7 @@
     
         <section id="text_columns">
             <article class="column1">   
-                <h3>Preise &amp; Reservation</h3>
+                <h2>Preise &amp; Reservation</h2>
                 <p>Die Nichtraucherwohnung wird wochenweise vermietet und steht am Anreisetag ab 15 Uhr und am Abreisetag bis 10 Uhr zu Ihrer Verfügung. </p>
                 <p>Kürzere Aufenthalte auf Anfrage, jedoch keine Wochenendvermietung.</p>
                 <p>Haustiere nur nach Rückfrage.</p>

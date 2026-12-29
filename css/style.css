@@ -236,7 +236,7 @@ ul
         font-size:14px;
 }
 
-#boxcontent article h3, #boxcontent article.large h3
+#boxcontent article h2
 {
         font-family: 'Raleway', sans-serif;
         font-size:20px;
@@ -354,6 +354,38 @@ ul
 }
 
 
+/* REGION */
+
+#region
+{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0 40px;
+        max-width: 900px;
+        margin: 0 auto;
+        padding: 0 30px 50px 30px;
+        line-height: 25px;
+        font-family: 'Raleway', sans-serif;
+        font-size: 14px;
+}
+
+#region h2
+{
+        flex: 1 0 100%;
+}
+
+#region article
+{
+        flex: 1 1 300px;
+}
+
+#region h3
+{
+        font-weight: bold;
+        margin-bottom: 5px;
+}
+
+
 /* FOUR COLUMNS */
 
 #four_columns, #text_columns
@@ -366,7 +398,7 @@ ul
         margin:0 auto;
 }
 
-#four_columns h2, #text_columns h3
+#four_columns h2, #text_columns h2, #region h2
 {
         font-size:20px;
         border-bottom: 1px solid #D6D0C1;
