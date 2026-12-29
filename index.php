@@ -372,9 +372,9 @@
                 <h2>Beschreibung</h2>
                 <p>Die grosszügige 4 ½- Zimmer-Wohnung liegt im 1. Stock und präsentiert sich folgendermassen:</p>
                <ul class="subspace">
-                  <li> 3 Schlafzimmer (5 Betten, 1 Kindergitterbett), </li>
+                  <li>3 Schlafzimmer für maximal 5 Gäste (5 Betten, 1 Kindergitterbett), </li>
                   <li>Wohnzimmer mit  Essplatz und gemütlicher Sitzecke, </li>
-                  <li>TV, Radio,</li>
+                  <li>WLAN, TV, Radio,</li>
                   <li>Küche (Geschirrspüler, Backofen, etc.), </li>
                   <li>Bad mit Dusche und 2 Lavabos, </li>
                   <li>separates WC,</li>

@@ -209,7 +209,7 @@ final class Authentication
 		}
 		else 
 		{
-			return crypt($password);
+			return password_hash($password, PASSWORD_BCRYPT);
 		}
 	}
 	
