@@ -1,33 +1,30 @@
 
 <!DOCTYPE HTML>
-<html><head>
+<html lang="de-CH"><head>
         <meta charset="UTF-8">
-        <meta name="keywords" content="Ferien, Ferienwohnung, Adelboden, Berner Oberland, Chalet, Skiferien, Familienurlaub, Schweizer Alpen" />
-        <meta name="description" content="Gem&uuml;tliche 4,5-Zimmer-Ferienwohnung in Adelboden zu vermieten. 3 Schlafzimmer, grosser Balkon mit herrlicher Aussicht auf Lohner und Steghorn. Ideal f&uuml;r Familien - Sommer und Winter." />
-        <meta name="Content-Language" content="de" />
+        <meta name="description" content="Impressum und Datenschutzerklärung der Ferienwohnung Chalet Arnika in Adelboden." />
 
         <!-- Open Graph / Social Media -->
         <meta property="og:type" content="website" />
-        <meta property="og:title" content="Ferienwohnung Chalet Arnika - Adelboden" />
-        <meta property="og:description" content="Gem&uuml;tliche 4,5-Zimmer-Ferienwohnung mit herrlicher Aussicht im Berner Oberland. 3 Schlafzimmer, grosser Balkon - ideal f&uuml;r Familien." />
+        <meta property="og:title" content="Impressum und Datenschutz – Chalet Arnika, Adelboden" />
+        <meta property="og:description" content="Impressum und Datenschutzerklärung der Ferienwohnung Chalet Arnika in Adelboden." />
         <meta property="og:image" content="https://www.chalet-adelboden.ch/img/chalet-slide-3.jpg" />
-        <meta property="og:url" content="https://www.chalet-adelboden.ch/" />
+        <meta property="og:url" content="https://www.chalet-adelboden.ch/impressum.php" />
         <meta property="og:locale" content="de_CH" />
 
         <!-- Canonical URL -->
-        <link rel="canonical" href="https://www.chalet-adelboden.ch/" />
+        <link rel="canonical" href="https://www.chalet-adelboden.ch/impressum.php" />
         <meta name="author" content="ferrari@web5.ch">
         <meta name="copyright" content="(c)Chalet Arnika, Dora Wettstein">
         <meta name="page-topic" content="Ferien, Immobilien">
         <meta name="robots" content="index,follow">
         <meta name="revisit-after" content="7 days">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Chalet Arnika - Adelboden - Ferienwohnung zu vermieten</title>
+        <title>Impressum und Datenschutz – Chalet Arnika, Adelboden</title>
         <link rel="stylesheet" href="css/reset.css" type="text/css" media="screen" />
         <link rel="stylesheet" href="css/style.css" type="text/css" media="screen" />
         <link href="lightbox/css/lightbox.css" rel="stylesheet" />
 	    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
-        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="shortcut icon" href="/favicon.ico" />
         <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
         <meta name="apple-mobile-web-app-title" content="Arnika" />
@@ -41,7 +38,7 @@
 
         <!-- include extern jQuery file but fall back to local file if extern one fails to load !-->
         <script src="https://code.jquery.com/jquery-1.7.2.min.js"></script>
-        <script type="text/javascript">window.jQuery || document.write('<script type="text/javascript" src="js\/vendor\/1.7.2.jquery.min"><\/script>')</script>
+        <script type="text/javascript">window.jQuery || document.write('<script type="text/javascript" src="js\/vendor\/1.7.2.jquery.min.js"><\/script>')</script>
 
         <script src="lightbox/js/lightbox.js"></script>
         <script src="js/vendor/prefixfree.min.js"></script>
@@ -199,40 +196,6 @@
 	</script>
 
 
-        <!-- Strukturierte Daten / Schema.org -->
-        <script type="application/ld+json">
-        {
-            "@context": "https://schema.org",
-            "@type": "LodgingBusiness",
-            "name": "Chalet Arnika",
-            "description": "Gemütliche 4,5-Zimmer-Ferienwohnung in Adelboden mit herrlicher Aussicht auf Lohner und Steghorn",
-            "url": "https://www.chalet-adelboden.ch/",
-            "image": "https://www.chalet-adelboden.ch/img/chalet-slide-3.jpg",
-            "address": {
-                "@type": "PostalAddress",
-                "streetAddress": "Röschtalweg 8",
-                "addressLocality": "Adelboden",
-                "postalCode": "3715",
-                "addressRegion": "BE",
-                "addressCountry": "CH"
-            },
-            "geo": {
-                "@type": "GeoCoordinates",
-                "latitude": "46.485896",
-                "longitude": "7.5506234"
-            },
-            "priceRange": "CHF 500/Woche",
-            "amenityFeature": [
-                {"@type": "LocationFeatureSpecification", "name": "3 Schlafzimmer", "value": true},
-                {"@type": "LocationFeatureSpecification", "name": "Balkon", "value": true},
-                {"@type": "LocationFeatureSpecification", "name": "Küche", "value": true},
-                {"@type": "LocationFeatureSpecification", "name": "WLAN", "value": true},
-                {"@type": "LocationFeatureSpecification", "name": "Parkplatz", "value": true}
-            ],
-            "numberOfRooms": "4.5",
-            "petsAllowed": "Auf Anfrage"
-        }
-        </script>
         <script async defer src="js/altcha/altcha.i18n.min.js" type="module"></script>
     </head>
 
